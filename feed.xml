@@ -5,30 +5,414 @@
     <link>https://gorilasixcl-maker.github.io/g6austral-rss/</link>
     <description>Noticias de Chile, defensa, seguridad e internacional seleccionadas por G6 Austral.</description>
     <language>es-CL</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:38:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:35:55 +0000</lastBuildDate>
     <item>
-      <title>Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero</title>
-      <link>http://www.df.cl/economia-y-politica/macro/presidenta-del-banco-central-rosanna-costa-sorprende-y-presenta-su</link>
-      <description>La economista, de esta manera, cumplirá su período de cinco años como cabeza del instituto emisor.</description>
-      <pubDate>Tue, 01 Dec 2026 22:34:12 +0000</pubDate>
+      <title>Fallece Warren Buffett, "el Oráculo de Omaha", a los 96 años poniendo fin a una era en Wall Street</title>
+      <link>http://www.df.cl/empresas/multinacionales/fallece-warren-buffett-el-oraculo-de-omaha-a-los-96-anos</link>
+      <description>El legendario inversionista transformó una deteriorada empresa textil en un conglomerado valorado en US$ 1,2 billones (millones de millones) y amasó una fortuna personal de unos US$ 160 mil millones. Su fallecimiento se produce a menos de un año de haber cedido el mando de Berkshire Hathaway.</description>
+      <pubDate>Wed, 02 Dec 2026 00:31:59 +0000</pubDate>
       <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000820261201180225/55575318731_a274134aae_o.jpg" medium="image" />
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000002120261201201326/WarrenBuffettRT1.jpg" medium="image" />
     </item>
     <item>
-      <title>Walker y Donoso formalizan candidatura a liderar la CPC y ponen el foco en la reactivación económica y el empleo</title>
-      <link>http://www.df.cl/economia-y-politica/pais/walker-y-donoso-formalizan-candidatura-a-liderar-la-cpc-y-ponen-el-foco-en</link>
-      <description>La dupla, que selló una alianza entre los gremios agrícola y de la construcción, apostó por dar continuidad al trabajo de Susana Jiménez y fortalecer el rol articulador del empresariado con el mundo político, académico y sindical.</description>
-      <pubDate>Tue, 01 Dec 2026 22:34:09 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000620261201185940/CPCinscripcion.png" medium="image" />
+      <title>Eduardo Durán (RN): “Los que se abstuvieron lo hicieron en forma consecuente”</title>
+      <link>https://www.latercera.com/politica/noticia/eduardo-duran-rn-los-que-se-abstuvieron-lo-hicieron-en-forma-consecuente/</link>
+      <description>El diputado de Renovación Nacional, quien había manifestado dudas antes de la votación del libelo acusatorio en contra del ministro de Justicia, Fernando Rabat, explicó por qué decidió rechazar y defendió a los parlamentarios del oficialismo que no optaron por ese mismo camino.</description>
+      <pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/IC54XUOM6RFRFPQIIL6CX46P6Y.jfif?auth=2683b5fb0a6d709400e8e8796018084a0ae6d9b2b9e14b27dafaf74201bb6b60&amp;smart=true&amp;width=1046&amp;height=1570" medium="image" />
+    </item>
+    <item>
+      <title>Juan Santana (PS) y rechazo de AC contra Rabat: “No estamos contentos (...) pero tampoco estamos derrotados”</title>
+      <link>https://www.latercera.com/politica/noticia/juan-santana-ps-y-rechazo-de-ac-contra-rabat-no-estamos-contentos-pero-tampoco-estamos-derrotados/</link>
+      <description>Luego de que el lunes la Cámara rechazara la acusación constitucional en contra del ministro de Justicia el diputado del Partido Socialista y uno de los firmantes del libelo descartó una autocrítica del sector asegurando: "Hicimos lo que ética y moralmente debíamos hacer".</description>
+      <pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/FQOEHMMASJAWZIU7HA4QKSWH7Y.jfif?auth=92ae46b74b6d28b0648dd961d62d7076d197aa29b6c50d1fe956ca43cf3e9068&amp;smart=true&amp;width=900&amp;height=1600" medium="image" />
+    </item>
+    <item>
+      <title>Rosanna Costa renuncia al Banco Central y gobierno sondea como primera opción a Juan Andrés Fontaine para su reemplazo</title>
+      <link>https://www.latercera.com/pulso/noticia/rosanna-costa-renuncia-al-banco-central-y-gobierno-sondea-como-primera-opcion-a-juan-andres-fontaine-para-su-reemplazo/</link>
+      <description>La economista, que comunicó su decisión al Presidente Kast este martes en La Moneda, dejará el BC a contar del 3 de febrero próximo, cuando vence su periodo como presidenta del instituto emisor, aunque su cupo como consejera se extendía hasta fines de 2029. El reemplazante de la primera mujer en la historia en encabezar el instituto emisor debe ser aprobado por el Senado por mayoría simple.</description>
+      <pubDate>Wed, 02 Dec 2026 00:28:44 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/XGXI7COUTRDT3G6WP2IZQ2XEHQ.jpg?auth=99401cec27f0603d863e06818707c688abe683cad93bf2458e55ee10da6b76cd&amp;smart=true&amp;width=4625&amp;height=2963" medium="image" />
+    </item>
+    <item>
+      <title>Insistencia a reforma migratoria y Naín-Retamal 2.0: La Moneda pone discusión inmediata a siete iniciativas de seguridad</title>
+      <link>https://www.latercera.com/politica/noticia/insistencia-a-reforma-migratoria-y-nain-retamal-20-la-moneda-pone-discusion-inmediata-a-siete-iniciativas-de-seguridad/</link>
+      <description>Entre las prioridades figuran, además, las normas Antibarricadas, Anticapuchas y la apodada Ley Mi Cabo. En tanto, con suma urgencia (plazo de 15 días) figuran la tipificación del delito de reclutamiento de niños y la ampliación de las hipótesis de tráfico de migrantes.</description>
+      <pubDate>Wed, 02 Dec 2026 00:19:12 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/GIJUS7HVQBFZPKNRV54EWQIOGM.jpg?auth=abc2d1ccd322863bcd207d72e45347c40d5dd150578f773a5cdc77a5ae77b571&amp;smart=true&amp;width=7412&amp;height=4944" medium="image" />
+    </item>
+    <item>
+      <title>Muere a los 96 años Warren Buffet, conocido como “Oráculo de Omaha”, destacado inversor y el hombre más rico del mundo en 2008</title>
+      <link>https://www.theclinic.cl/2026/12/01/muere-a-los-96-anos-warren-buffet-conocido-como-oraculo-de-omaha-destacado-inversor-y-el-hombre-mas-rico-del-mundo-en-2008/</link>
+      <description>Pese a su enorme fortuna, prefirió vivir una vida mayormente austera. Hijo de un senador, desde corta edad mostró su talento en los negocios, comprando sus primeras acciones a los 11 años. The post Muere a los 96 años Warren Buffet, conocido como “Oráculo de Omaha”, destacado inversor y el hombre más rico del mundo en 2008 appeared first on The Clinic .</description>
+      <pubDate>Wed, 02 Dec 2026 00:10:19 +0000</pubDate>
+      <source>The Clinic</source>
+      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1829197-diseno-sin-titulo-204.jpg" medium="image" />
+    </item>
+    <item>
+      <title>MK4: Hacienda ingresa indicaciones y Comisión de Hacienda del Senado aprueba el proyecto en general</title>
+      <link>https://www.latercera.com/pulso/noticia/mk4-hacienda-ingresa-indicaciones-y-comision-de-hacienda-del-senado-aprueba-el-proyecto-en-general/</link>
+      <description>Este martes la instancia inició la votación en particular y se aprobaron los artículos correspondientes al Fonavi y el AVV. Entre las indicaciones, se reforzó el gobierno corporativo del Fonavi, se pusieron bordes a las acciones con voto múltiple y se propuso reducir el quorum en votaciones claves de las empresas, desde dos tercios a cuatro séptimos.</description>
+      <pubDate>Wed, 02 Dec 2026 00:05:54 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/HDVW7KC32ZBWXH4T5HCU4PZOTU.jpg?auth=239097076b6cae8a182a8c6edd0088c3fc87cfe22538e72a935dde9e0fc80386&amp;smart=true&amp;width=5823&amp;height=3882" medium="image" />
+    </item>
+    <item>
+      <title>Ruta comercial a las Malvinas: RN expresa su respaldo a alcalde de Punta Arenas y releva soberanía chilena en Estrecho de Magallanes</title>
+      <link>https://www.latercera.com/politica/noticia/ruta-comercial-a-las-malvinas-rn-expresa-su-respaldo-a-alcalde-de-punta-arenas-y-releva-soberania-chilena-en-estrecho-de-magallanes/</link>
+      <description>Desde el partido de la autoridad comunal abordaron controversia con Argentina y destacaron que “la soberanía de Chile sobre el Estrecho de Magallanes es indiscutible”, además de recordar que el derecho a la libre navegación se encuentra amparado por tratados internacionales.</description>
+      <pubDate>Tue, 01 Dec 2026 23:59:25 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/JJCLKEW52FBN7F6AI4JINTY7OU.jpg?auth=363a71450bcfbff72c7944d9688bbcba0346b486473612799a0bdfc9acb312db&amp;smart=true&amp;width=900&amp;height=600" medium="image" />
+    </item>
+    <item>
+      <title>¿Y el Congreso?</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/y-el-congreso/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:58:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/5WZ7AIEXLVFXNCCVJVYV6PPH3I.jpg?auth=5eef56aa7dcf88bee1fdc7f9d11bce6bf652c90c24ddbb1194172c6145ccd408&amp;smart=true&amp;width=5709&amp;height=3806" medium="image" />
+    </item>
+    <item>
+      <title>Cuando la política silencia a las víctimas</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/cuando-la-politica-silencia-a-las-victimas/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:56:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/5DWH26G3JZGE5F3MBH6YEHWU6M.jpg?auth=561a3099d5778827a1e08940d00fc79a4324aa7127c59ef0013b97fcbdb0f0aa&amp;smart=true&amp;width=3500&amp;height=2333" medium="image" />
+    </item>
+    <item>
+      <title>Una buena noticia</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/una-buena-noticia/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:54:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/54LZ65W6FVABTJNQJCLWTCOE4U.jpg?auth=dce783146cd7552b4436ae72af708b74ad33b75b5990f01bb7a06fef97b22fb1&amp;smart=true&amp;width=8192&amp;height=5464" medium="image" />
+    </item>
+    <item>
+      <title>Gobierno incluye en proyecto de reajuste modificaciones a la megarreforma y fija tope del copago a sala cuna</title>
+      <link>https://www.latercera.com/pulso/noticia/gobierno-incluye-en-proyecto-de-reajuste-modificaciones-a-la-megarreforma-y-fija-tope-del-copago-a-sala-cuna/</link>
+      <description>La propuesta de alza salarial de 4,6% nominal comenzó a discutirse en la Comisión de Hacienda de la Cámara de Diputados. Entre los otros temas que contempla la iniciativa se modifica la Ley sobre Impuesto a las Ventas y Servicios para eximir de IVA los servicios que las universidades presten al Estado.</description>
+      <pubDate>Tue, 01 Dec 2026 23:52:53 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/M7J3Z4M3SBD4NDKF65NYML6FHA.jpeg?auth=e85ad14efe4f16bade791c1e27f08f46cbcc387f8d0c905f416485b815e61e7f&amp;smart=true&amp;width=1600&amp;height=900" medium="image" />
+    </item>
+    <item>
+      <title>España</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/espana/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:52:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/BVMR4VKA6FGLBJNPFSS4BVEU3M.jpg?auth=4bb0d5e0eb53cd8e1ad239dcffc04cfdaefa161566d8ff5bfccfe29c6b7eb64f&amp;smart=true&amp;width=3200&amp;height=2133" medium="image" />
     </item>
     <item>
       <title>Aguas Andinas paraliza captación desde el Mapocho por anomalías que atribuye a Minera Los Bronces</title>
       <link>http://www.df.cl/empresas/industria/aguas-andinas-paraliza-captacion-desde-el-mapocho-por-anomalias-que</link>
       <description>La sanitaria metropolitana asegura que el suministro en Lo Barnechea, Vitacura y Las Condes funciona con normalidad gracias a traspasos de agua desde el río Maipo. También advierte que, si el problema se alarga, podría afectar la producción.</description>
-      <pubDate>Tue, 01 Dec 2026 22:33:47 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 23:51:53 +0000</pubDate>
       <source>Diario Financiero</source>
       <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000120261201191853.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Fracasa licitación intercomunal de scooters eléctricos: Lime y Whoosh salen de Las Condes y Jet queda como único operador</title>
+      <link>http://www.df.cl/empresas/industria/fracasa-licitacion-intercomunal-de-scooters-electricos-lime-y-whoosh-salen</link>
+      <description>El concurso contemplaba el despliegue de cerca de 1.800 vehículos en tres comunas del sector oriente durante dos años. Tras el desistimiento de ambas compañías, el municipio iniciará un nuevo proceso de concesión.</description>
+      <pubDate>Tue, 01 Dec 2026 23:51:11 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000920261201170549/Scootersurbanos_LimeSyWhoosh.png" medium="image" />
+    </item>
+    <item>
+      <title>Tasa de casos policiales</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/tasa-de-casos-policiales/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:50:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/2KQLLI3AT5BMBIXXQGFP3WB6EU.jpeg?auth=3bec8a21b5a95f2916db1f76e8d1a958187a5f5686fa8bd3f1a0d380e6cf9b0c&amp;smart=true&amp;width=6000&amp;height=4000" medium="image" />
+    </item>
+    <item>
+      <title>El Gigante de Tarapacá y la herencia cultural de Chile</title>
+      <link>https://www.latercera.com/cartas-al-director/noticia/el-gigante-de-tarapaca-y-la-herencia-cultural-de-chile/</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 23:48:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/JC33VUHLXJCMDBRPIRH4USUM4I.jpg?auth=ca82b9cd43bd5feb1d224b34784c6db67d0cf2f4e26680b54b351e1a49bc8cce&amp;smart=true&amp;width=1600&amp;height=840" medium="image" />
+    </item>
+    <item>
+      <title>Fiscalía sigue empujando ir a juicio y cárcel efectiva para Torrealba pese a acuerdo paralelo entre la defensa y el CDE</title>
+      <link>https://www.latercera.com/nacional/noticia/fiscalia-sigue-empujando-ir-a-juicio-y-carcel-efectiva-para-torrealba-pese-a-acuerdo-paralelo-entre-la-defensa-y-el-cde/</link>
+      <description>En el caso de que el Ministerio Público decida sumarse a estas tratativas, tiene hasta el despacho del auto de apertura para oficializarlo ante el tribunal. En ese caso, deberá modificar la acusación y así bajar considerablemente la pena de 28 años solicitada previamente.</description>
+      <pubDate>Tue, 01 Dec 2026 23:41:22 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/GJ346WHSZFDJXH24RGR3RRGR24.jpg?auth=53366c024fcc69aa6c0db56da161844679eec12025e4aa5a8be36a400212c7ff&amp;smart=true&amp;width=4600&amp;height=3066" medium="image" />
+    </item>
+    <item>
+      <title>Oposición cuestiona revocación de pensiones de gracia y oficialismo defiende decisión</title>
+      <link>https://www.latercera.com/politica/noticia/oposicion-cuestiona-revocacion-de-pensiones-de-gracia-y-oficialismo-defiende-decision/</link>
+      <description>Ambos sectores políticos se dividieron ante la decisión del Ejecutivo. El tema ya fue complejo durante la administración Boric, y la izquierda ya anunció que citará a las autoridades pertinentes para entregar los antecedentes de esta resolución.</description>
+      <pubDate>Tue, 01 Dec 2026 23:40:57 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/SY7ICCDXZJHCHNRLIH66JLHTZM.jpg?auth=d6139c2151cc724cc7da33a66f92cd91b1acb9709ff1b0d02a948e913b130685&amp;smart=true&amp;width=3195&amp;height=2130" medium="image" />
+    </item>
+    <item>
+      <title>Muere el legendario inversionista Warren Buffett</title>
+      <link>https://www.latercera.com/pulso/noticia/muere-el-legendario-inversionista-warren-buffett/</link>
+      <description>La octava fortuna del mundo, falleció este martes a los 96 años. El "Oráculo de Omaha" había dejado la presidencia de Berkshire Hathaway en septiembre pasado.</description>
+      <pubDate>Tue, 01 Dec 2026 23:40:19 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/H5BNBPLPWXTDIJWUROCFRK67EA.jpg?auth=722990618a7600861103f5ee3247f16b317fdd2e57c508b803b4eac9a7392881&amp;smart=true&amp;width=5723&amp;height=3815" medium="image" />
+    </item>
+    <item>
+      <title>Índice de Desarrollo Humano: Chile anota su mayor puntaje histórico y lidera en América Latina</title>
+      <link>https://www.latercera.com/pulso/noticia/indice-de-desarrollo-humano-chile-anota-su-mayor-puntaje-historico-y-lidera-en-america-latina/</link>
+      <description>Chile se mantuvo en el lugar 39 en el informe anual del Programa de las Naciones Unidas para el Desarrollo (PNUD). Con esto, terminó la racha de dos años consecutivos de caídas.</description>
+      <pubDate>Tue, 01 Dec 2026 23:40:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/NMNYRBTBPVCUXLVRQLGJRPYPRI.jpg?auth=52d331ba817d4d880007fcd559041af4c5314b225edbddfac995a0b17cb1dcb6&amp;smart=true&amp;width=3200&amp;height=2134" medium="image" />
+    </item>
+    <item>
+      <title>Conexiones 5G superan por primera vez el 4G y la Subtel prepara nuevo concurso para 2027</title>
+      <link>https://www.latercera.com/pulso/noticia/conexiones-5g-superan-por-primera-vez-el-4g-y-la-subtel-prepara-nuevo-concurso-para-2027/</link>
+      <description>La subsecretaria de Telecomunicaciones, Romina Garrido, aseguró que la licitación se está preparando para el primer semestre del 2027, es con un foco en el 5.5G o stand alone, para usos más productivos.</description>
+      <pubDate>Tue, 01 Dec 2026 23:40:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/Y6TGYD5PKNG2LC7ZFFQHKYR3W4.jpeg?auth=da43c5af375d0cce384d0bf26a6cd760813af5383787860acb8cd9d82917bd64&amp;smart=true&amp;width=2528&amp;height=1686" medium="image" />
+    </item>
+    <item>
+      <title>Economía chilena se contrae 1,7% en octubre y expertos ven que PIB 2026 puede caer hasta 0,7%</title>
+      <link>https://www.latercera.com/pulso/noticia/economia-chilena-se-contrae-17-en-octubre-expertos-ven-que-pib-2026-puede-caer-hasta-07/</link>
+      <description>Para los economistas, lo que más sorprendió fue la caída de 1% del Imacec no minero. En tanto, minería y la industria fueron los sectores que más retrocedieron. Con esto, entre enero y octubre la actividad acumula una contracción de 0,6%.</description>
+      <pubDate>Tue, 01 Dec 2026 23:40:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/BHFZIQ3UWVCJRKGHQFFR52QWDY.JPG?auth=cc22e05503285c82f6dac4eaa158496fd5075e949a721673a7e00848a68b4395&amp;smart=true&amp;width=1200&amp;height=800" medium="image" />
+    </item>
+    <item>
+      <title>Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero</title>
+      <link>http://www.df.cl/economia-y-politica/macro/presidenta-del-banco-central-rosanna-costa-sorprende-y-presenta-su</link>
+      <description>La economista, de esta manera, cumplirá su período de cinco años como cabeza del instituto emisor.</description>
+      <pubDate>Tue, 01 Dec 2026 23:39:42 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000002120261201180225/COSTAROSANNABCJC_202511134.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Muere el billonario Warren Buffett, exdirector ejecutivo de Berkshire Hathaway, a los 96 años - BioBioChile</title>
+      <link>https://news.google.com/rss/articles/CBMiggJBVV95cUxQUi02R2pHVmxfZWpnSGdMMDNNd19YRUN2VjFyOS14TnRCSFJxcmJBcVF3RVowZjFvYUxSS29Yb2g4bjEzMmlRQWNBZzJzaTlYUnZ4MlNYdEMwbUh5bC1SS3hHYWFKMThENUJleERnNFV1allDNmxqY0ZHMEhZVXlXZkUzdTdvdUlzOWQtR1pSNmZqcDYyYWxKZmJyTmVxR2tncXRSdHB6RnU3SFNYNXFETHhFTUQycDBIa3JEVVk2bk1iX3FmRU5BeWd5WERZeTljX3pzUVF2Uy14VGlhem5yZ2JlVjZFQlU2VkxuMGhYcjNtVWtZeEUzWEJHNmlhYnFzQ3c?oc=5</link>
+      <description>Muere el billonario Warren Buffett, exdirector ejecutivo de Berkshire Hathaway, a los 96 años BioBioChile Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años BBC Fallece Warren Buffett, "el Oráculo de Omaha", a los 96 años Diario Financiero Muere el legendario inversionista Warren Buffett La Tercera Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años EL PAÍS</description>
+      <pubDate>Tue, 01 Dec 2026 23:38:16 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
+    </item>
+    <item>
+      <title>La Moneda desconoce su meta de expulsión de migrantes y llama a diferenciar compromisos de campaña de la gestión actual</title>
+      <link>https://www.latercera.com/politica/noticia/la-moneda-desconoce-su-meta-de-expulsion-de-migrantes-y-llama-a-diferenciar-compromisos-de-campana-de-la-gestion-actual/</link>
+      <description>En campaña, Kast planteó la posibilidad de deportar a 330 mil migrantes irregulares. El lunes, el subsecretario Pavez aseguró que nunca se planteó esa posibilidad. Y, este martes, hizo un llamado a diferenciar los compromisos de campaña del actuar del gobierno.</description>
+      <pubDate>Tue, 01 Dec 2026 23:35:30 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/JJSCMAPTDRDOFGKU4BWZBS3O3Q.jpg?auth=a78ca3fcf3d8a8fede4614677f7c05c16105c000b697ba27289006e566b3ce71&amp;smart=true&amp;width=3500&amp;height=2333" medium="image" />
+    </item>
+    <item>
+      <title>Calor extremo, tormentas eléctricas y crecidas de ríos: los fenómenos que marcan el inicio del verano meteorológico</title>
+      <link>https://www.latercera.com/nacional/noticia/calor-extremo-tormentas-electricas-y-crecidas-de-rios-los-fenomenos-que-marcan-el-inicio-del-verano-meteorologico/</link>
+      <description>Temperaturas que podrían alcanzar los 35°C en el centro-sur del país, precipitaciones cordilleranas y emergencias por el aumento de los caudales mantienen desplegados a los organismos de emergencia. A ello se suma una Alerta Roja por incendio forestal en Chiloé, mientras expertos advierten que El Niño podría favorecer nuevos episodios meteorológicos extremos durante los próximos meses.</description>
+      <pubDate>Tue, 01 Dec 2026 23:33:20 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/UGICVFN7N5EOJENP5K53QUYHA4.jpg?auth=99cd55038ae8ed8085318f743d5869aeaa5903beff74f19c475e4b6ed035ccbd&amp;smart=true&amp;width=3200&amp;height=2133" medium="image" />
+    </item>
+    <item>
+      <title>Encuesta CEP revela un fuerte deterioro en la percepción de la situación económica y pesimismo alcanza niveles similares a los de la crisis asiática</title>
+      <link>http://www.df.cl/economia-y-politica/politica/encuenta-cep-revela-un-fuerte-deterioro-en-la-percepcion-de-la-situacion</link>
+      <description>De 18% a 35% aumentó la proporción de personas que manifiestan su preocupación por el empleo desde la pasada encuesta de abril-mayo de este año.</description>
+      <pubDate>Tue, 01 Dec 2026 23:33:02 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000120261201095514.jpg" medium="image" />
+    </item>
+    <item>
+      <title>El salto de la matrícula extranjera en educación superior: crece 21,9% y venezolanos lideran por primera vez</title>
+      <link>https://www.latercera.com/nacional/noticia/el-salto-de-la-matricula-extranjera-en-educacion-superior-crece-219-y-venezolanos-lideran-por-primera-vez/</link>
+      <description>Los 59.522 foráneos matriculados en 2025 son el registro más alto de la historia. A su vez, los 15.814 alumnos provenientes de Venezuela son la principal fuerza de extranjeros en casas de estudio superiores, dejando atrás el liderazgo histórico de los peruanos.</description>
+      <pubDate>Tue, 01 Dec 2026 23:31:45 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/5Y75YNN6UJFRHGSKLSX7MD2NNM.jpg?auth=491a899ebe6631b6c2faea4c63457278576b3608666960425ae50a174bd57096&amp;smart=true&amp;width=4871&amp;height=3247" medium="image" />
+    </item>
+    <item>
+      <title>Primera visita de Estado de un líder norcoreano a China en 44 años: ¿Qué buscan Kim Jong-un y Xi Jinping con su cita en Beijing?</title>
+      <link>https://www.latercera.com/mundo/noticia/primera-visita-de-estado-de-un-lider-norcoreano-a-china-en-44-anos-que-buscan-kim-jong-un-y-xi-jinping-con-su-cita-en-beijing/</link>
+      <description>La actual visita de Kim a China es la séptima que realiza desde que asumió el poder en 2011, pero la primera que tiene carácter de visita de Estado. Su abuelo, Kim Il Sung, fue el último en recibir estos honores ceremoniales, en 1982.</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:31 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/MPRTXC6CDZG4XBWM2PKVJC2NNI.JPG?auth=933122b575fb59e9d328b432fc38d638f4974cabc67140302933babc6c59bea8&amp;smart=true&amp;width=6747&amp;height=4798" medium="image" />
+    </item>
+    <item>
+      <title>Imacec cae 1,7% en octubre; muere carabinero tras persecución en Lampa, y gobierno revocará 232 pensiones de gracia del estallido social</title>
+      <link>https://www.ciperchile.cl/2026/12/01/radar-01-12-26/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=radar-01-12-26</link>
+      <description>La entrada Imacec cae 1,7% en octubre; muere carabinero tras persecución en Lampa, y gobierno revocará 232 pensiones de gracia del estallido social se publicó primero en CIPER Chile .</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:20 +0000</pubDate>
+      <source>CIPER Chile</source>
+      <ns0:content url="https://www.ciperchile.cl/wp-content/uploads/banner-radar2.png" medium="image" />
+    </item>
+    <item>
+      <title>Comienza marcha blanca del Plan Pedalea Seguro en el Cerro San Cristóbal: registro será sólo para bicicletas de enduro</title>
+      <link>https://www.latercera.com/nacional/noticia/comienza-marcha-blanca-del-plan-pedalea-seguro-en-el-cerro-san-cristobal-registro-sera-solo-para-bicicletas-de-enduro/</link>
+      <description>La medida, aunciada por Iván Poduje, sufrió algunas modificaciones respecto de las iniciales y finalmente la inscripción no será para todos. Igualmente, la idea es reducir el número de accidentes por exceso de velocidad bajo ciertas condiciones y parámetros.</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:07 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/2UEB2U6WGZEIXDULXD3LX5ELKY.jpg?auth=d998c190131ae150caac163d5e1cf3a8a1f0beed73a964bda84611e280aa0931&amp;smart=true&amp;width=5295&amp;height=3481" medium="image" />
+    </item>
+    <item>
+      <title>CMPC ve “favorables” los cierres de plantas de celulosa en el mundo y recuerda “crisis de precios” de la década de los 90</title>
+      <link>https://www.latercera.com/pulso/noticia/cmpc-ve-favorables-los-cierres-de-plantas-de-celulosa-en-el-mundo-y-recuerda-crisis-de-precios-de-la-decada-de-los-90/</link>
+      <description>La compañía considera que la integración de plantas de celulosa y fábricas de papel en China es un factor relevante en el ciclo de precios y recuerda que, en Occidente, entre 2019 y 2025 han cerrado unidades por 7,5 millones de toneladas de capacidad de celulosa. “Si hacemos las cosas bien, vamos a ser siempre competitivos en esta industria”, dijo el CEO, Francisco Ruiz Tagle.</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/VWP6FU7XXVEYRLBRBAGXCIKFBM.jpg?auth=f6cf060e2100f7cc94538b0b3f60c477d486a3e1c4d1e9cd795076e29d0998cc&amp;smart=true&amp;width=3236&amp;height=2157" medium="image" />
+    </item>
+    <item>
+      <title>Las lecciones que deja el Presupuesto 2027</title>
+      <link>https://www.latercera.com/editorial/noticia/las-lecciones-que-deja-el-presupuesto-2027/</link>
+      <description>El Ejecutivo debe internalizar que al proponer cambios en programas emblemáticos, debe traer propuestas alternativas que conciten apoyo. A su vez, es preocupante que parlamentarios hayan insistido en presentar indicaciones inadmisibles.</description>
+      <pubDate>Tue, 01 Dec 2026 23:30:00 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/DVZBUJA6Q5DJDM753GPGDQUPD4.jpg?auth=e11d9b640016a1b3e18af43303109d5794da1464c001eb9fcd33c4c3c8ec87b6&amp;smart=true&amp;width=3500&amp;height=2334" medium="image" />
+    </item>
+    <item>
+      <title>Prevención del VIH y salud sexual: UOH acerca información y test rápidos a la comunidad universitaria - De Mar a Cordillera TV</title>
+      <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTTRrQ3FNNzNIZ0xqTW9Lc05NN2JuMUlSVksyRndXSG1tN2stejNoU2l0WEhiMkFBWGhjbDR2QTBRWWFXdTltVVZPQ1NCXzl1RW1RVTZodWx0UUlTUnFUNmRuczRXclJ5LUdiTHlQZ0VFZ2tXVmxxX1ZMdW1LUGhfdUc4bmp4Q0tVamZBSmNwNWxyWFVha1ZJdHhQZE9ZSUJFYnpQVWxlSFNDOGlSV0RuVG5qS3E0UkhIbnhrc0pVSFViZWc0X1NESXJMN3RadS0xckdFVnc5c0NiQQ?oc=5</link>
+      <description>Prevención del VIH y salud sexual: UOH acerca información y test rápidos a la comunidad universitaria De Mar a Cordillera TV</description>
+      <pubDate>Tue, 01 Dec 2026 23:27:03 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
+    </item>
+    <item>
+      <title>A un año de los incendios de La Araucanía: la historia de las vecinas que reconstruyeron su hogar y trabajan en conexión y prevención ante futuras emergencias</title>
+      <link>https://www.theclinic.cl/2026/12/01/a-un-ano-de-los-incendios-de-la-araucania-la-historia-de-las-vecinas-que-reconstruyeron-su-hogar-y-trabajan-en-conexion-y-prevencion-ante-futuras-emergencias/</link>
+      <description>Ingrid Cruces y Yasna Concha perdieron sus casas durante los incendios forestales que afectaron a La Araucanía en febrero de 2025. Ambas recibieron viviendas de Desafío Levantemos Chile y hoy participan en comunidades que buscan prepararse para nuevas emergencias. En paralelo, la fundación y Entel trabajan para reforzar la conectividad en zonas expuestas a desastres. “Cada día nos vamos preparando más”, cuenta Ingrid. The post A un año de los incendios de La Araucanía: la historia de las vecinas que reconstruyeron su hogar y trabajan en conexión y prevención ante futuras emergencias appeared first on The Clinic .</description>
+      <pubDate>Tue, 01 Dec 2026 23:26:00 +0000</pubDate>
+      <source>The Clinic</source>
+      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1827351-perdieron-sus-casas-en-los-incendios-de-la-araucania-volvieron-a-levantarlas-y-hoy-se-preparan-para-la-proxima-emergencia-2.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Argentina aclara que denuncia por vuelo a Malvinas apunta al operador de la aeronave y no a Chile</title>
+      <link>https://www.latercera.com/politica/noticia/argentina-aclara-que-denuncia-por-vuelo-a-malvinas-apunta-al-operador-de-la-aeronave-y-no-a-chile/</link>
+      <description>El canciller argentino precisó que las actuaciones se dirigen contra el responsable del avión, cuya matrícula pertenece al registro aeronáutico británico, que Buenos Aires desconoce.</description>
+      <pubDate>Tue, 01 Dec 2026 23:24:52 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/NSMSN272HBBS7FJM3ANLWEQFXM.jpg?auth=bde4f7c521a2d1934b73afe1f62f0fb9985e7566e34d1657f14e67232c5eaed9&amp;smart=true&amp;width=1200&amp;height=728" medium="image" />
+    </item>
+    <item>
+      <title>Pellegrini, luego de la sufrida clasificación en la Copa del Rey: “No es fácil para un plantel jugar en tres competiciones”</title>
+      <link>https://www.latercera.com/el-deportivo/noticia/pellegrini-luego-de-la-sufrida-clasificacion-en-la-copa-del-rey-no-es-facil-para-un-plantel-jugar-en-tres-competiciones/</link>
+      <description>El Ingeniero valoró el resultado y no consideró que haya disputado este duelo ante el Extremadura con un equipo B.</description>
+      <pubDate>Tue, 01 Dec 2026 23:23:47 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/23CBVDOA4VHL3NWI5TY33RLE6M.jpg?auth=e8183acfb0b0c3cba5889e8a124b727bd2a3cccb49715dab5943db7b55074bfc&amp;smart=true&amp;width=828&amp;height=552" medium="image" />
+    </item>
+    <item>
+      <title>Contraloría destapa fallas críticas del SAMU en Talca: emergencias vitales esperan hasta 20 minutos</title>
+      <link>https://www.latercera.com/nacional/noticia/contraloria-destapa-fallas-criticas-del-samu-en-talca-emergencias-vitales-esperan-hasta-20-minutos/</link>
+      <description>En mayo, 63 de las 99 emergencias de riesgo vital registradas superaron el máximo de ocho minutos para recibir atención. La auditoría también detectó que el 98% de las solicitudes de apoyo a la red de atención primaria fueron rechazadas o no respondidas.</description>
+      <pubDate>Tue, 01 Dec 2026 23:23:20 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/PEJOT7QXSBFRNAJ2QFGUQ4LATM.jpg?auth=a51da829c32ac29e9df6fc653f5ac9a7ac224304249f8525f21105586123a177&amp;smart=true&amp;width=1200&amp;height=800" medium="image" />
+    </item>
+    <item>
+      <title>Walker y Donoso formalizan candidatura a liderar la CPC y ponen el foco en la reactivación económica y el empleo</title>
+      <link>http://www.df.cl/economia-y-politica/pais/walker-y-donoso-formalizan-candidatura-a-liderar-la-cpc-y-ponen-el-foco-en</link>
+      <description>La dupla, que selló una alianza entre los gremios agrícola y de la construcción, apostó por dar continuidad al trabajo de Susana Jiménez y fortalecer el rol articulador del empresariado con el mundo político, académico y sindical.</description>
+      <pubDate>Tue, 01 Dec 2026 23:21:59 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000620261201185940/CPCinscripcion.png" medium="image" />
+    </item>
+    <item>
+      <title>CMPC señala que existen alternativas de crecimiento para la compañía, pero persisten las dudas sobre Natureza</title>
+      <link>https://www.theclinic.cl/2026/12/01/cmpc-senala-que-existen-alternativas-de-crecimiento-para-la-compania-pero-persisten-las-dudas-sobre-natureza/</link>
+      <description>En su Investor Day, la compañía abordó las dudas del mercado sobre la rentabilidad, el financiamiento y los plazos de Natureza, mientras avanza en la obtención de permisos y prepara alternativas de crecimiento más allá del megaproyecto en Brasil. The post CMPC señala que existen alternativas de crecimiento para la compañía, pero persisten las dudas sobre Natureza appeared first on The Clinic .</description>
+      <pubDate>Tue, 01 Dec 2026 23:07:00 +0000</pubDate>
+      <source>The Clinic</source>
+      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1829094-cmpc-2-2.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Presidente Kast valora gestión de Rosanna Costa tras su renuncia al Banco Central: “Condujo la institución en años muy exigentes”</title>
+      <link>https://www.latercera.com/politica/noticia/presidente-kast-valora-gestion-de-rosanna-costa-tras-su-renuncia-al-banco-central-condujo-la-institucion-en-anos-muy-exigentes/</link>
+      <description>El Mandatario resaltó el aporte de la economista a la estabilidad del país. Su salida del Consejo del instituto emisor se hará efectiva el 3 de febrero de 2027, cuando expire su mandato, pese a que su periodo como consejera se extendía hasta diciembre de 2029.</description>
+      <pubDate>Tue, 01 Dec 2026 23:04:58 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/IFBF7ZTCS5FX7AON4325HD5ONY.jpg?auth=d3572bce5ad0422fa54239c2bf1482778e46f8c81af321fa1f5d010e16d2feee&amp;smart=true&amp;width=5867&amp;height=3912" medium="image" />
+    </item>
+    <item>
+      <title>Comisión de Hacienda del Senado aprueba en general proyecto de MK4</title>
+      <link>http://www.df.cl/mercados/banca-fintech/comision-de-hacienda-del-senado-aprueba-en-general-proyecto-de-mk4</link>
+      <description>Se introdujeron Ias indicaciones del Ministerio de Hacienda sobre la gobernanza del Fonavi y el AVV.</description>
+      <pubDate>Tue, 01 Dec 2026 23:04:17 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000920261201192038/MinisteriodeHaciendaAton1.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces - BioBioChile</title>
+      <link>https://news.google.com/rss/articles/CBMijwJBVV95cUxPTHdYTERjWlNDMXlkdnJUN1JQRDlQblRXWDJvd1hPYkZOM25xY0N5SEJObk1mTm9JU1I2dk1uNlExN0V3RDJiTktVZVMwd2YyTWpjMUN6TXowNUo0b0QzT3QzRkRfbkRMQXlGX3V5MUVVbGU0Wm9ZOFBDNXh2cDlQb2RtS1hud1pFdWl3R1JhRXgtQlRKZnllZjB1YmNmbDFYYkVrWTQ5eVJzTG5aRTFoSWVESTVURzE1ZzJLbld4YXJTRVJzUmZrWXA1QU5MVHM4MTQ4d0hHVGpwUFRybk9UT2hmbF83X01GbHM3UFp1d1Vnc2R1dWJxdnZhY2sxQzVRQjkyUUtweUJjUlRDdUlB?oc=5</link>
+      <description>Aguas Andinas paraliza 6 plantas de producción de agua potable ante problemas en minera Los Bronces BioBioChile Aguas Andinas paraliza captación desde el Mapocho por anomalías que atribuye a Minera Los Bronces Diario Financiero Un derrame en una minera de la cordillera obligó a suspender plantas de agua potable en Santiago de Chile: qué pasó Tiempo de San Juan Aguas Andinas comunica paralización de plantas de producción de agua potable en cuenca del Mapocho El Mostrador Falla en Los Bronces provoca descarga de solución minera al estero San Francisco y activa fiscalización home.doe.cl</description>
+      <pubDate>Tue, 01 Dec 2026 22:59:37 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
+    </item>
+    <item>
+      <title>La broma en película de Ryan Reynolds por la que Netflix debe pagar millonaria multa a museo italiano - BioBioChile</title>
+      <link>https://news.google.com/rss/articles/CBMilAJBVV95cUxNQmhGanJGV0pDZF9MNEFEV0JyWGlJZU9KR1VkV2NIRExoQ1FYOHkxRjk2VjRfUWdLckxqU0xma2lKY3l0Sk82TVp5OV9oT3dWRFVYV0tSUk5rWWh2Rl9waDRyZGpsWEhaTzZCWFRRQnNvQUw1by1Sd0M5eTZFX2kwRXZVMVhVcl96M0NpT2FRU2lTU2pTTkhQX3JvcWRtTXppV0xYM0dLUE9YUkZ1VmRoUnNvbTdQV3JxZndvdkl2czJnUmluaDJ1d3hseU9sdWxZdjUtY2RzQnZIVHkzWGduU3Vnd2VDUzZHaXhpRVlqMjNENWtQUl9ha0JORXJzRHJfRG5kWTF0TlRXWW5tYkhScHVUT0E?oc=5</link>
+      <description>La broma en película de Ryan Reynolds por la que Netflix debe pagar millonaria multa a museo italiano BioBioChile En 2019 Ryan Reynolds hizo un chiste con una estatua en una película. Ahora Italia condena a Netflix a pagar 420.000 euros 3DJuegos La plataforma incluyó en su película ‘6 Underground’ una secuencia en la que Ryan Reynolds y Dave Franco bromean sobre el tamaño del falo de la famosa estatua Facebook Justicia italiana ratifica millonaria sanción a Netflix por broma sobre el David de Miguel Ángel Enfoque Digital TV Tribunal de Florencia ordena a Netflix y a productoras pagar 420 000 € por una escena de David Mezha.net</description>
+      <pubDate>Tue, 01 Dec 2026 22:50:10 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
+    </item>
+    <item>
+      <title>Aguas Andinas informa paralización de seis plantas de agua potable en la cuenca del Mapocho por “anomalías” que atribuye a faena de mina Los Bronces</title>
+      <link>https://www.latercera.com/nacional/noticia/aguas-andinas-informa-paralizacion-de-seis-plantas-de-agua-potable-en-la-cuenca-del-mapocho-por-anomalias-que-atribuye-a-faena-de-mina-los-bronces/</link>
+      <description>La sanitaria aseguró que el suministro en sectores de Las Condes, Lo Barnechea y Vitacura opera con normalidad gracias al traspaso de agua desde el río Maipo. Sin embargo, advirtió sobre las eventuales consecuencias de una prolongación del evento.</description>
+      <pubDate>Tue, 01 Dec 2026 22:48:19 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/CEUN5FXXEJERZJDRI57VLMWGRY.jpg?auth=ea6f54615a6625db5b6b46d6f08b917f463e99562a62f176d28ac615846e4d6b&amp;smart=true&amp;width=1200&amp;height=800" medium="image" />
+    </item>
+    <item>
+      <title>Polémica por certificado de Parisi suma nuevos episodios: odontólogo presenta recurso y abogado se querella contra la diputada</title>
+      <link>https://www.latercera.com/nacional/noticia/polemica-por-certificado-de-parisi-suma-nuevos-episodios-odontologo-presenta-recurso-y-abogado-se-querella-contra-la-diputada/</link>
+      <description>Esto, luego de que la legisladora del PDG presentara un certificado médico para ausentarse de sus labores en la Cámara de Diputados, el cual, sin embargo, no fue reconocido por el odontólogo cuya firma aparece en el documento.</description>
+      <pubDate>Tue, 01 Dec 2026 22:44:36 +0000</pubDate>
+      <source>La Tercera</source>
+      <ns0:content url="https://www.latercera.com/resizer/v2/RTOLQRE37RFBROI3S635BX4X6U.jpg?auth=c54059c165fc8a3377525f131669a83bf1f53d31005ac3ffdd642ece5bc53574&amp;smart=true&amp;width=5814&amp;height=3876" medium="image" />
+    </item>
+    <item>
+      <title>Rosanna Costa deja el Banco Central: quiénes son los candidatos favoritos para sucederla y por qué</title>
+      <link>https://www.ex-ante.cl/negocios/banco-central-cartas-suceder-costa/</link>
+      <description>Rosanna Costa se mantendrá al frente del Banco Central hasta el próximo 3 de febrero, fecha en que se hará efectiva su renuncia. El Presidente…</description>
+      <pubDate>Tue, 01 Dec 2026 22:44:35 +0000</pubDate>
+      <source>Ex-Ante</source>
+      <ns0:content url="https://www.ex-ante.cl/wp-content/uploads/2026/12/Copia-de-Portadas-reales-AFTER-OFFICE-12.png" medium="image" />
+    </item>
+    <item>
+      <title>Pensiones de gracia del 18-O: pagos del Estado llegan a $8.811.342.493 y gobierno alista revocaciones</title>
+      <link>https://www.ex-ante.cl/nacional/pensiones-de-gracia-del-18-o-8-811-342-493/</link>
+      <description>La Tesorería General de la República informó que desde 2022 —año en que comenzó a entregar el beneficio— había repartido cerca de US$ 9 millones…</description>
+      <pubDate>Tue, 01 Dec 2026 22:40:29 +0000</pubDate>
+      <source>Ex-Ante</source>
+      <ns0:content url="https://www.ex-ante.cl/wp-content/uploads/2026/08/Plaza-Baquedano-Oct.-18-2022.webp" medium="image" />
+    </item>
+    <item>
+      <title>Chile y Estados Unidos suscriben acuerdos para fortalecer seguridad fronteriza y aduanera que incluyen identificación biométrica</title>
+      <link>http://www.df.cl/economia-y-politica/pais/chile-y-estados-unidos-suscriben-acuerdos-para-fortalecer-seguridad</link>
+      <description>Los instrumentos permitirán fortalecer el intercambio de información y mejorar el control de cargas y medios de transporte, reforzando las capacidades de ambos países para detectar amenazas y combatir el crimen organizado transnacional.</description>
+      <pubDate>Tue, 01 Dec 2026 22:40:15 +0000</pubDate>
+      <source>Diario Financiero</source>
+      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000001020261201175436/WhatsAppImage20261201at3.jpeg" medium="image" />
+    </item>
+    <item>
+      <title>Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile - BioBioChile</title>
+      <link>https://news.google.com/rss/articles/CBMijwJBVV95cUxQMXZhdElDLUFGWlFtV2ZhQ1NlWGEwMWpvZzYyaFkwVktTRjdPWWNuTHptNmpONlpFbmU3M2RnTGd2Rzh4cTBnRURGVEI3WFRvbWR6TEVXQXlkSWN0QS0yQVVheE55YWlRMlFUUmR0MjlfNGZhaUE2ZHZLbkhwczRWWVJRT2RON1FvWmFNN3ZaQmpnSFJBR2R3ZF9XbWkwbVZsV2V5N1Mxc0pVUkhZUVdhSVI5X29pdTFCejRoOVN0RVl4RjFfeEp2N3RaZ3d4VXRYYTRvN2VCa205T0sycjAtek5GZk5tUnl0ek1Hd2RERWtyNDluc3hoeG5lY045ZUZVZ04xUWlrNV9BRUl3LV9R?oc=5</link>
+      <description>Gobierno de Milei recula y dice: vuelo de Punta Arenas a Malvinas denunciado no es atribuible a Chile BioBioChile Barros descarta denuncia de Milei sobre vuelo a Malvinas: no pasó por espacio aéreo argentino BioBioChile “No involucra al Estado de Chile”: Canciller Pérez responde a reclamo argentino por vuelo a Malvinas ADN Radio Crecen los roces con Argentina por las conexiones comerciales chilenas con las islas Malvinas Universidad de Chile Gobierno de Milei denuncia violación del espacio aéreo argentino por vuelo entre Punta Arenas y las Malvinas y anuncia acciones penales La Tercera</description>
+      <pubDate>Tue, 01 Dec 2026 22:31:12 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
     </item>
     <item>
       <title>Familia Piñera Morel conmemora 40 años de trabajo filantrópico en el natalicio del expresidente Piñera</title>
@@ -69,6 +453,14 @@
       <pubDate>Tue, 01 Dec 2026 22:14:18 +0000</pubDate>
       <source>La Tercera</source>
       <ns0:content url="https://www.latercera.com/resizer/v2/BKNIAVJABBCNDJC27ZWYMSCI2M.jpg?auth=249a897c5f915e0d596b37b3e730f8d8f9254aed289ff51934041e8895bc1cab&amp;smart=true&amp;width=900&amp;height=598" medium="image" />
+    </item>
+    <item>
+      <title>Copa del Rey: Betis de Pellegrini despertó a tiempo, vence al Extremadura y está entre los 32 mejores - BioBioChile</title>
+      <link>https://news.google.com/rss/articles/CBMirwJBVV95cUxPOUlHazVZeG43dTJZMUpVUF9sWnBYdXZTMlBKMGNKME1hUmxacElYbFB5ZnpVZkZCblFnWkN1UUpDVTAyNGdMaDFMcjlCZ1RWY3NxT19weW1Yem44aUFsclZaMGhSeS1JX0x3ZUNXTktYeHpFSDgyRDc1U3RTRzUxelZ5bWNfRS1vcEpLNHBBbzFrTV9VeXhVVjRya1RWaS1iVlhSNGt2ajhzaTRTcDV0XzFKeFViR3dHZGc3b1FjQ2tPeWp1aTBZVm5CandsMjhXLTJxR1RENlRQcmZFaGZLRTRuU3lxLWFnN0FOc3ZPQ3U3YXlxYVNGYTJycG45dC16RGZOM2loQ1VfQzF6ZjFsRlNnNVRXNHBmdG1ZVjFxQ2Jzb3Q0Z1F5QTBtYjJLVEE?oc=5</link>
+      <description>Copa del Rey: Betis de Pellegrini despertó a tiempo, vence al Extremadura y está entre los 32 mejores BioBioChile El Betis de Pellegrini le ganó a Extremadura y pasó de ronda en la Copa del Rey ESPN Chile Extremadura - Betis: resumen, resultado y goles del partido de la Copa del Rey MARCA Pellegrini, luego de la sufrida clasificación en la Copa del Rey: “No es fácil para un plantel jugar en tres competiciones” La Tercera Extremadura 1 - Betis 3: resumen, goles y resultado Diario AS</description>
+      <pubDate>Tue, 01 Dec 2026 22:14:17 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
     </item>
     <item>
       <title>Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2</title>
@@ -165,22 +557,6 @@
       <pubDate>Tue, 01 Dec 2026 21:57:25 +0000</pubDate>
       <source>La Tercera</source>
       <ns0:content url="https://www.latercera.com/resizer/v2/O6E3FZI4TRBB3KCGURHO73DXAU.jpg?auth=35f1f4e14a0c3785de15f95fbcee19c46fbfc76bf73f82da5089a53a988b496a&amp;smart=true&amp;width=2048&amp;height=1366" medium="image" />
-    </item>
-    <item>
-      <title>Crecimiento e inflación moderada: los escenarios de Julius Baer para el próximo año</title>
-      <link>http://www.df.cl/mercados/bolsa-monedas/julius-baer-y-2027-el-riesgo-no-es-la-recesion-sino-una-inflacion-que-no</link>
-      <description>Entre sus apuestas, favoreció los bonos de mayor calidad crediticia y vio además en la reciente caída del cobre una oportunidad de inversión.</description>
-      <pubDate>Tue, 01 Dec 2026 21:56:24 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261130/imag/foto_0000001020261130233256/NYSERT.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Fracasa licitación intercomunal de scooters eléctricos: Lime y Whoosh salen de Las Condes y Jet queda como único operador</title>
-      <link>http://www.df.cl/empresas/industria/fracasa-licitacion-intercomunal-de-scooters-electricos-lime-y-whoosh-salen</link>
-      <description>El concurso contemplaba el despliegue de cerca de 1.800 vehículos en tres comunas del sector oriente durante dos años. Tras el desistimiento de ambas compañías, el municipio iniciará un nuevo proceso de concesión.</description>
-      <pubDate>Tue, 01 Dec 2026 21:56:12 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000920261201170549/Scootersurbanos_LimeSyWhoosh.png" medium="image" />
     </item>
     <item>
       <title>Tribunal de Defensa de la Libre Competencia aprueba acuerdo extrajudicial entre la FNE e I-MED</title>
@@ -311,6 +687,14 @@
       <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000520261201180621/477184588.jpg" medium="image" />
     </item>
     <item>
+      <title>Cesfam Nororiente llevó test rápidos de VIH a estudiantes de la UdeC - La Tribuna</title>
+      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEszeGRnbXN3ZS1jNUpYUmwwYXliMzhkUHdRZWltR19tWXBod0VOaXFib1VmbFRiSFlvZnV3anNtTndXdzJFUURIOHY3Q2JESk1VWHRYSWVKb0lQLXhyV0JBREd5Z1J5Z2I4cTExaEZuZDVvM3h2aW41OHJReWZIRUFKMjBRWmF1X3ROQTZ2LTdleThqWVFIMWRaVE5ocHItVElOMVVfdDgteVJ0bkNZYjhhSGRLZ9IBvgFBVV95cUxQNmlLTDR3NFdoYldmYWh3RjN4dUlRUXJYLXo1TkxjU0JVZkJSNU80RHVoNXpYUFhfb1p3cVNoa0hTemZPTWktaWEwN0J5V3hoWko2T3VMTGtab01Bb2tYRjZoa2h3SXNiRm9tQUFCSzAtUGdCRllLcUpkSVBMQndoaDMyQWRGUmVZYnFiQl9fQlgtY0dKN296amRKcVE4cG1mN3dKcnpORmUzU21ybktDaVRFdHlrZ0cyOC1xcVhR?oc=5</link>
+      <description>Cesfam Nororiente llevó test rápidos de VIH a estudiantes de la UdeC La Tribuna</description>
+      <pubDate>Tue, 01 Dec 2026 21:18:08 +0000</pubDate>
+      <source>Google News Chile</source>
+      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
+    </item>
+    <item>
       <title>Rosanna Costa presenta su renuncia al Consejo del Banco Central y dejará el organismo en febrero de 2027</title>
       <link>https://www.theclinic.cl/2026/12/01/rossana-costa-renuncia-a-la-presidencia-del-banco-central-se-hara-efectiva-en-febrero-de-2027/</link>
       <description>La presidenta del Banco Central informó al presidente José Antonio Kast que dejará el cargo el 3 de febrero de 2027, cuando concluya su período como consejera del ente emisor. Mientras tanto, continuará ejerciendo sus funciones. The post Rosanna Costa presenta su renuncia al Consejo del Banco Central y dejará el organismo en febrero de 2027 appeared first on The Clinic .</description>
@@ -333,14 +717,6 @@
       <pubDate>Tue, 01 Dec 2026 21:12:02 +0000</pubDate>
       <source>Ex-Ante</source>
       <ns0:content url="https://www.ex-ante.cl/wp-content/uploads/2026/12/Portadas-Ex-Ante-29.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Canciller Pérez Mackenna sobre el vuelo no autorizado entre Punta Arenas y las islas Malvinas: “No involucran al Estado de Chile”</title>
-      <link>https://www.theclinic.cl/2026/12/01/canciller-perez-mackenna-sobre-el-vuelo-no-autorizado-entre-punta-arenas-y-las-islas-malvinas-no-involucran-al-estado-de-chile/</link>
-      <description>Pérez Mackenna sostuvo que la declaración argentina se refiere a una aeronave extranjera fuera del espacio aéreo chileno y afirmó que el vuelo cumplió la normativa nacional e internacional aplicable en Chile. The post Canciller Pérez Mackenna sobre el vuelo no autorizado entre Punta Arenas y las islas Malvinas: “No involucran al Estado de Chile” appeared first on The Clinic .</description>
-      <pubDate>Tue, 01 Dec 2026 21:09:32 +0000</pubDate>
-      <source>The Clinic</source>
-      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1828951-a_uno_1763660.jpg" medium="image" />
     </item>
     <item>
       <title>“Lo bueno es que viene un cambio”: Coquimbo arremete contra Milad por querer una final entre la U y Colo Colo en la Copa Chile</title>
@@ -391,7 +767,7 @@
       <ns0:content url="https://www.latercera.com/resizer/v2/QY5YPTKKWNE45MTHRWZTBVE6JA.jpg?auth=42a9c966a9d6a9c590335645ef615a2a8ea5fdaef05dd3b3c7522a2f61ee8d2c&amp;smart=true&amp;width=1800&amp;height=1200" medium="image" />
     </item>
     <item>
-      <title>EMI Odeón chilena celebra 100 años con lanzamientos de discos de Los Prisioneros, Jorge González, La Ley y Los Jaivas</title>
+      <title>EMI Odeón chilena celebra 100 años con lanzamientos de discos de Los Prisioneros, Jorge González y Los Jaivas</title>
       <link>https://www.latercera.com/culto/noticia/emi-odeon-chilena-celebra-100-anos-con-lanzamientos-de-discos-de-los-prisioneros-jorge-gonzalez-y-los-jaivas/</link>
       <description>Una de las discográficas esenciales para entender el desarrollo del catálogo nacional, con artistas que van de Violeta Parra y Los Huasos Quincheros hasta Bambú y Kudai, lanzará a partir de 2027 numerosos títulos en vinilo, CD y casete que abarcan lo mejor de su centenario. Para inaugurar el hito, ya está disponible un box set de Los Prisioneros.</description>
       <pubDate>Tue, 01 Dec 2026 20:59:07 +0000</pubDate>
@@ -401,7 +777,7 @@
     <item>
       <title>Rosanna Costa renuncia sorpresivamente al Banco Central y dejará el Consejo en febrero de 2027 - La Tercera</title>
       <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOaURWakR2ZXVCdXFOM2pDWXh1RHd2Q1BaVTNwODlxczF6VWU2bU1GUlgwVVc0NXFKeEZMdUxWOG1xWWNYaFJneFpObkUzR3ktVzU0ZENCS3NGd194dXNBX2l5TW9aVEszVnVvNjktQkZqUFlvVER2M0NTRUJrQ0o5ZENXQzV0bWZwZ3Yxa0xvcVRaMjMzc1FF0gG4AUFVX3lxTE9JR1NEeE1JZ1VoMTJsLW4yMVJJMnJpaDdIeFhiZ1JkX0hrd1lVVjhZSmZwTFlockl0ekhGeXVHZUxCckx4UWoyVjZJRnRKODc2bXVIcDBlQXpaTGZfem5BMDBuWkRueUF3bFZ2emk5b0ZHdWRhaGFCZXJQQ2lqbjcxZFVBeEFWeW8zLTE2SUVwWEFUUzgyM3VMZG5ES3NiQXZzekxkR3pZYUhhUHlqTXhBU0NHNFBQNWQ?oc=5</link>
-      <description>Rosanna Costa renuncia sorpresivamente al Banco Central y dejará el Consejo en febrero de 2027 La Tercera Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero Diario Financiero Rosanna Costa presenta su renuncia al Consejo del Banco Central: se hará efectiva desde febrero Teletrece La presidenta del Banco Central de Chile dejará el cargo tras finalizar su mandato MarketScreener España Rosanna Costa presenta su renuncia al Banco Central y dejará organismo al término de su mandato BioBioChile</description>
+      <description>Rosanna Costa renuncia sorpresivamente al Banco Central y dejará el Consejo en febrero de 2027 La Tercera Rosanna Costa deja el Banco Central: quiénes son los candidatos favoritos para sucederla y por qué Ex-ante Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero Diario Financiero Rosanna Costa presenta su renuncia al Banco Central y dejará organismo al término de su mandato BioBioChile Rosanna Costa anuncia sorpresiva salida del Banco Central y adelanta la renovación de su Consejo El Mostrador</description>
       <pubDate>Tue, 01 Dec 2026 20:57:36 +0000</pubDate>
       <source>Google News Chile</source>
       <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
@@ -413,14 +789,6 @@
       <pubDate>Tue, 01 Dec 2026 20:55:26 +0000</pubDate>
       <source>La Tercera</source>
       <ns0:content url="https://www.latercera.com/resizer/v2/I3AR26IBZFF7RKKN6GCSV7S25Q.jpeg?auth=a5d6792766772058cbd906c99fd4ed7584067c01d6fac1010a1167ce45c4a99e&amp;smart=true&amp;width=5804&amp;height=3869" medium="image" />
-    </item>
-    <item>
-      <title>“Caso muelas” suma nueva arista: presentan querella contra Zandra Parisi por falsificación y uso malicioso de certificado odontológico</title>
-      <link>https://www.theclinic.cl/2026/12/01/caso-muelas-suma-nueva-arista-presentan-querella-contra-zandra-parisi-por-falsificacion-y-uso-malicioso-de-certificado-odontologico/</link>
-      <description>La acción judicial fue presentada por el abogado Gabriel Salinas ante el Cuarto Juzgado de Garantía de Santiago y apunta a esclarecer la elaboración y uso del documento con el que la diputada justificó un reposo de 14 días. Entre las diligencias solicitadas está realizar un peritaje para determinar la autenticidad de la firma del odontólogo Francisco Valdés. The post “Caso muelas” suma nueva arista: presentan querella contra Zandra Parisi por falsificación y uso malicioso de certificado odontológico appeared first on The Clinic .</description>
-      <pubDate>Tue, 01 Dec 2026 20:55:04 +0000</pubDate>
-      <source>The Clinic</source>
-      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1829073-nuevo-tamano-clinic-2026-12-01t171858-193.jpg" medium="image" />
     </item>
     <item>
       <title>Comienza desalojo de toma ex-INIA en Los Vilos y Ejecutivo destaca que se han materializado trece restituciones de terrenos ocupados</title>
@@ -437,374 +805,6 @@
       <pubDate>Tue, 01 Dec 2026 20:46:22 +0000</pubDate>
       <source>Google News Chile</source>
       <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
-    </item>
-    <item>
-      <title>Grupo Prada cambia su nombre a Grupo 1913 tras comprar Versace</title>
-      <link>http://www.df.cl/internacional/ft/grupo-prada-cambia-su-nombre-a-grupo-1913-tras-comprar-versace</link>
-      <description>El cambio de nombre corporativo tiene como objetivo diferenciar las marcas de su empresa matriz y rendir homenaje a los orígenes de la marca de lujo italiana.</description>
-      <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000620261201173445/PRADAREUTERS.png" medium="image" />
-    </item>
-    <item>
-      <title>“Chile Aprende IA”: Ministerio de Ciencia lanza plan gratuito para capacitar a 200 mil personas en inteligencia artificial</title>
-      <link>https://www.latercera.com/nacional/noticia/chile-aprende-ia-ministerio-de-ciencia-lanza-plan-gratuito-para-capacitar-a-200-mil-personas-en-inteligencia-artificial/</link>
-      <description>La ministra Ximena Lincolao destacó que la alfabetización en estas herramientas es clave para evitar brechas y fomentar el pensamiento crítico ante el avance de la tecnología.</description>
-      <pubDate>Tue, 01 Dec 2026 20:43:32 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/LAPZNJZDPNHBHMB3EUXFODA37E.jpg?auth=e9d18e2556f736b1846081382fc9ee3216d300e15ced933f89ad7e5838bac255&amp;smart=true&amp;width=470&amp;height=449" medium="image" />
-    </item>
-    <item>
-      <title>Un dulce récord: Chile llega a 1,15 millones de colmenas y el número de apicultores llega a máximos desde 2019</title>
-      <link>https://www.latercera.com/pulso/noticia/record-colmena-de-abejas-miel-apicultores-maximos-desde-2019/</link>
-      <description>Maule es la región con más colmenas: 288.960, el 25,2% del total nacional.</description>
-      <pubDate>Tue, 01 Dec 2026 20:43:26 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/2M4YAJJ5QVHQLPYKGLUJWKEYUY.jpg?auth=64925aed6724ae1fd1e14f57581bd4bba140a82b0b05b19fe573a2b361b40626&amp;smart=true&amp;width=1200&amp;height=800" medium="image" />
-    </item>
-    <item>
-      <title>Las razones de la UDI para pedir la renuncia a diputada que votó a favor AC contra Rabat</title>
-      <link>https://www.latercera.com/videos/noticia/las-razones-de-la-udi-para-pedir-la-renuncia-a-diputada-que-voto-a-favor-ac-contra-rabat/</link>
-      <description>El presidente de la UDI, Guilermo Ramírez explicó los motivos sobre la solicitud de renuncia a la diputada de la bancada, Ximena Naranjo, luego de que la parlamentaria votará a favor de AC en contra del Ministro Fernando Rabat.</description>
-      <pubDate>Tue, 01 Dec 2026 20:43:24 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/LFUGI2ID5BGW5AWH7WYPSYEATM.jpg?auth=77b5ec54e559ed2a3f8a1e78751399cb4e94c2304ee18a86609de2d985b2163e&amp;smart=true&amp;width=888&amp;height=500" medium="image" />
-    </item>
-    <item>
-      <title>Michael Caine, Batman y Alfred: así se construyó al mayordomo más duro del cine</title>
-      <link>https://www.latercera.com/culto/noticia/michael-caine-batman-y-alfred-asi-se-construyo-al-mayordomo-mas-duro-del-cine/</link>
-      <description>Desde la visita de Christopher Nolan a su casa de campo con el guion de Batman Begins hasta el pasado militar que el actor inglés imaginó para el personaje: las anécdotas detrás de su recordado rol en la trilogía.</description>
-      <pubDate>Tue, 01 Dec 2026 20:40:16 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/VJ5VBRRVMZEIHCNDNI7NVRMTXM.jpg?auth=9aeaf2f3f1a20f20fdbab88c9769e6fd84a04c6c322d70651d4fe4acc904294c&amp;smart=true&amp;width=1800&amp;height=1200" medium="image" />
-    </item>
-    <item>
-      <title>Filial de Hapag-Lloyd elige a Iquique para iniciar la unificación de su marca portuaria Hanseatic Global Terminals en Latinoamérica</title>
-      <link>http://www.df.cl/regiones/tarapaca/empresas/hapag-lloyd-elige-a-iquique-para-iniciar-la-unificacion-de-su-marca</link>
-      <description>La concesionaria ITI pasó a operar bajo el nombre de Hanseatic Global Terminals Iquique, en el marco del plan de expansión de la filial de Hapag-Lloyd, que busca alcanzar cerca de 30 terminales en el mundo hacia 2030. Entre enero y octubre de este año, la operación local movilizó más de 2,6 millones de toneladas de carga e incorporó cuatro grúas 100% eléctricas.</description>
-      <pubDate>Tue, 01 Dec 2026 20:38:32 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000920261201160447/HGTIquique.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Detienen a la exprimera dama de Paraguay por el escándalo del Ueno Bank</title>
-      <link>https://www.latercera.com/mundo/noticia/detienen-a-la-exprimera-dama-de-paraguay-por-el-escandalo-del-ueno-bank/</link>
-      <description>Leticia Ocampos fue puesta a disposición de la Fiscalía, en el marco de la investigación sobre el escándalo que acabó costando el cargo a su marido, el expresidente Santiago Peña.</description>
-      <pubDate>Tue, 01 Dec 2026 20:38:09 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/C2GTSELBSFGFTN22MQ2XZPYKWU.jpeg?auth=ce8e65781be936d466cfe35ac3307be9078c90ec540f79f0d39bd3c0fae7a002&amp;smart=true&amp;width=1376&amp;height=774" medium="image" />
-    </item>
-    <item>
-      <title>CrowdGPT usa las GPU domésticas de voluntarios para entrenar un modelo de IA - Mezha.net</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxQX04zeXZscHhpa180UHlGei1heW81eHY5N2VYVTE5WVlLaTN0RldNMjJrdWJIc1FZWFZnazRXajJxQWstbU5ORGUtampnWGJnNWhieFZtOEdUM0FTbzJyc0RTR09KLW5BTEYzT0h3UWFKWGZ1WDRaWVBIV1I1bUFpRDBaczdLWFVqYlk3MkJBNlluZk91UUtr?oc=5</link>
-      <description>CrowdGPT usa las GPU domésticas de voluntarios para entrenar un modelo de IA Mezha.net</description>
-      <pubDate>Tue, 01 Dec 2026 20:35:22 +0000</pubDate>
-      <source>Google News Chile</source>
-      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
-    </item>
-    <item>
-      <title>Operativo en pleno campus Rancagua: Estudiantes de la UOH accedieron a test rápidos de VIH - El Tipógrafo</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVB4aFVjaVRnTmRPcThVY2Uza0xBakVrOThNb2hlVnhRdGJNSGFtQTA1Uk1ROExUMWpGSFZWaFdzaTd5RUhHekN6MzJlX0wyOXFKb0hwRkhnLXZ3M01zeE50Z1pxamxxU2c1M2NEWmVJUXo0b0had2ZNMzltT2dWNlhoNmdSbWxqY3B0VEtzVG9yNlJ1aEt1QzBBaUhycTlGYjVlVnB5eGdvLW9OY0psYXlQN0xsVTE3Z2xSOA?oc=5</link>
-      <description>Operativo en pleno campus Rancagua: Estudiantes de la UOH accedieron a test rápidos de VIH El Tipógrafo</description>
-      <pubDate>Tue, 01 Dec 2026 20:31:24 +0000</pubDate>
-      <source>Google News Chile</source>
-      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
-    </item>
-    <item>
-      <title>Quiroz admite que la última cifra de Imacec “es un resultado que no nos gusta”, pero dice que ve "señales alentadoras"</title>
-      <link>http://www.df.cl/economia-y-politica/congreso/quiroz-admite-que-la-ultima-cifra-de-imacec-es-un-resultado-que-no-nos</link>
-      <description>También se refirió, entre otros temas, a la encuesta CEP que lo ubica como el político peor evaluado, señalando que pese a ello “este ministro no se pierde, en términos de hacia dónde vamos, el camino que tenemos que recorrer y los cambios profundos que tenemos que hacer en nuestra economía para iniciar un desarrollo sostenible de largo plazo”.</description>
-      <pubDate>Tue, 01 Dec 2026 20:30:00 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000001520261201170125/WhatsAppImage20261201at16.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Boric en la FIL de Guadalajara: “El conocimiento que necesita una sociedad abierta no se descarga de Internet ni se le pide a una máquina”</title>
-      <link>https://www.theclinic.cl/2026/12/01/boric-en-la-fil-de-guadalajara-el-conocimiento-que-necesita-una-sociedad-abierta-no-se-descarga-de-internet-ni-se-le-pide-a-una-maquina/</link>
-      <description>El expresidente Gabriel Boric fue parte este lunes de la Feria Internacional del Libro de Guadalajara. En un auditorio que celebró sus intervenciones, el exjefe de Estado se refirió a su administración y fallidas apuestas, como la reforma tributaria o la condonación del CAE. Además, Boric tuvo mensajes para Donald Trump y recuerdos a Salvador Allende. Sobre el final, en cierta línea con lo que planteó Allende en ese mismo espacio en los setenta, Boric cerró con que “el conocimiento que necesita una sociedad abierta no se descarga de Internet ni se le pide a una máquina: se acumula con la experiencia, en la lucha, con la lectura, el diálogo con las personas que no son como uno, para eso existen las universidades, los libros”. Y selló: “Por eso estoy dando esta conferencia y no dando un baile de ocho segundos en TikTok“. The post Boric en la FIL de Guadalajara: “El conocimiento que necesita una sociedad abierta no se descarga de Internet ni se le pide a una máquina” appeared first on The Clinic .</description>
-      <pubDate>Tue, 01 Dec 2026 20:28:59 +0000</pubDate>
-      <source>The Clinic</source>
-      <ns0:content url="https://static.theclinic.cl/media/og-watermarked/20261201-1829095-imagenes-fichas-112.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Robo a un camión con chocolates y persecución en la Ruta 5: detalles del procedimiento que terminó con la muerte del cabo 1° Camilo Jara</title>
-      <link>https://www.latercera.com/nacional/noticia/robo-a-un-camion-de-chocolates-y-persecucion-en-la-ruta-5-los-detalles-del-procedimiento-que-termino-con-la-muerte-del-cabo-1-camilo-jara/</link>
-      <description>Una banda habría amenazado a tres peonetas para robar el vehículo desde un centro de distribución de una empresa de alimentos. Durante su escape, habrían terminado por chocar con el cuartel móvil manejado por Jara, quien falleció por la gravedad de sus lesiones. El conductor del camión, un hombre de 46 años con múltiples antecedentes policiales, fue detenido en el lugar de la colisión.</description>
-      <pubDate>Tue, 01 Dec 2026 20:28:57 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/PONMHKGDUFGMZJIOZWE2RJXMLM.jpeg?auth=c6b140804df6e5b02b455cef03bec6781a166b647225cd428289a913c8f1d032&amp;smart=true&amp;width=5518&amp;height=3679" medium="image" />
-    </item>
-    <item>
-      <title>Reino Unido denuncia daños en la residencia de su embajador en Kiev en plena oleada de ataques rusos</title>
-      <link>https://www.latercera.com/mundo/noticia/reino-unido-denuncia-danos-en-la-residencia-de-su-embajador-en-kiev-en-plena-oleada-de-ataques-rusos/</link>
-      <description>El gobierno británico convocó al encargado de negocios ruso en Londres.</description>
-      <pubDate>Tue, 01 Dec 2026 20:28:35 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/PJEWCSHWYZH2FNDEPZ6XRISVJY.jpeg?auth=3fb2b5a6dafa8a45b5a38225855c0fa5d7dd701a222e84491e9ea4e09d5f545c&amp;smart=true&amp;width=1280&amp;height=960" medium="image" />
-    </item>
-    <item>
-      <title>Minisverso Fest de PepsiCo en Parque Los Silos - Asociación Nacional de Avisadores de Chile</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE03M2liU0RaeGxiTHZ5eXJlQ0NycWJrUVNBUENWNGM4ZUJPcXZUYkNsY0poU3Q2SnB3ajVuTHprdV8tSTBsMmp1cjNqaWdPMkw5WVpSLWRYbGNZYVpiYVkzNmdSQW1rTjhz?oc=5</link>
-      <description>Minisverso Fest de PepsiCo en Parque Los Silos Asociación Nacional de Avisadores de Chile</description>
-      <pubDate>Tue, 01 Dec 2026 20:28:11 +0000</pubDate>
-      <source>Google News Chile</source>
-      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
-    </item>
-    <item>
-      <title>Caso Ueno Bank: fiscalía paraguaya ordena detención de exprimera dama en investigación por lavado de dinero</title>
-      <link>http://www.df.cl/internacional/politica/fiscalia-paraguaya-ordena-detencion-de-exprimera-dama-en-investigacion-por</link>
-      <description>La medida se produce semanas después del colapso de la firma financiera y de la destitución de Santiago Peña, quien permanece en prisión preventiva.</description>
-      <pubDate>Tue, 01 Dec 2026 20:24:10 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000001220261201171933/20261105T131316Z_102853543_RC2OHOAQ4EVM_RTRMADP_3_.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Carabineros informa estado de funcionario tras choque de vehículo policial con camión: se mantiene en cuidados intensivos</title>
-      <link>https://www.latercera.com/nacional/noticia/carabineros-informa-estado-de-funcionario-tras-choque-de-vehiculo-policial-con-camion-se-mantiene-en-cuidados-intensivos/</link>
-      <description>Según señaló el director de sanidad del recinto hospitalario, el uniformado ingresó con una fractura de cráneo y fractura de tórax, pero ha tenido una evolución "parcialmente satisfactoria".</description>
-      <pubDate>Tue, 01 Dec 2026 20:21:48 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/GZJN7NKUFBFTPGNNL3645Y2XDQ.jpg?auth=10e2fdfc4750dbed72da8673c8cb637692668cf6821c7f115984938b7da9cb94&amp;smart=true&amp;width=1200&amp;height=800" medium="image" />
-    </item>
-    <item>
-      <title>CompensaTuViaje: la startup que busca democratizar la mitigación de la huella de carbono</title>
-      <link>https://www.latercera.com/emprendimiento/noticia/compensatuviaje-la-startup-que-busca-democratizar-la-mitigacion-de-la-huella-de-carbono/</link>
-      <description>Con microcompensaciones desde US$9 y una app que rastrea desplazamientos desde los 5 km/h, esta startup, quiere ser " el Betterfly de la compensación de la huella de carbono", según su fundador.</description>
-      <pubDate>Tue, 01 Dec 2026 20:20:18 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/6EKPMI222BBBXG4FIQDNJN7RJA.jpg?auth=1192026c41134f5ed1df2320f4cbb36b77d2d3ab5790b1ca4eadc29dcc1308b6&amp;smart=true&amp;width=2667&amp;height=4000" medium="image" />
-    </item>
-    <item>
-      <title>Alejandro Fernández, socio de Gemines: “La economía puede crecer 3% o más el año que viene. Los riesgos son a la baja”</title>
-      <link>https://www.ex-ante.cl/entrevista/imacec-cae-17-octubre-economia/</link>
-      <description>El economista Alejandro Fernández, socio de Gemines Consultores, aborda el negativo resultado del Imacec de octubre, los factores detrás del deterioro de la actividad y…</description>
-      <pubDate>Tue, 01 Dec 2026 20:18:17 +0000</pubDate>
-      <source>Ex-Ante</source>
-      <ns0:content url="https://www.ex-ante.cl/wp-content/uploads/2026/12/Alejandro-Fernandez-1.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Buque de la Armada de Corea del Sur visitará Valparaíso después de 14 años</title>
-      <link>https://www.latercera.com/nacional/noticia/armada-de-corea-del-sur-visitara-valparaiso-despues-de-14-anos/</link>
-      <description>La llegada del buque de entrenamiento, ROKS Hansando, incluye la participación en la Exponaval 2026, así como también dictar un seminario abordo de la embarcación. Se trata del primer barco escuela de dicho país que llega a Chile, ya que los que visitaron anteriormente eran de combate o logístico.</description>
-      <pubDate>Tue, 01 Dec 2026 20:14:10 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/4G2LTCWEQRF5ZBC6TMJBLFBCRQ.jpeg?auth=167db354c8a0be2bd600c69159e0ac1a917adc61e98fef0935d2683141ac8271&amp;smart=true&amp;width=1000&amp;height=562" medium="image" />
-    </item>
-    <item>
-      <title>Las 9 comunas de la RM con corte de luz programado para este miércoles</title>
-      <link>https://www.latercera.com/servicios/noticia/las-9-comunas-de-la-rm-con-corte-de-luz-programado-para-este-miercoles-10/</link>
-      <description>Revisa a continuación el detalle con los sectores afectados y horarios de la interrupción del servicio, requerida para la realización de trabajos.</description>
-      <pubDate>Tue, 01 Dec 2026 20:13:39 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/YR3RBXGE5JDUNDEUPJLT4C3BW4.jpg?auth=99da77fe9049ed19eacab019bb64d3e2214257141a1a31bc4d51de4a885569e6&amp;smart=true&amp;width=5184&amp;height=3456" medium="image" />
-    </item>
-    <item>
-      <title>La paradoja de los índices de condiciones financieras</title>
-      <link>https://www.ex-ante.cl/opinion/paradoja-indices-financieros/</link>
-      <description>Los índices de condiciones financieras son herramientas útiles, pero su lectura requiere especial cautela durante períodos de turbulencia, particularmente cuando las tasas caen. Una mejora…</description>
-      <pubDate>Tue, 01 Dec 2026 20:10:31 +0000</pubDate>
-      <source>Ex-Ante</source>
-      <ns0:content url="https://www.ex-ante.cl/wp-content/uploads/2025/02/Cifras-indicadores-de-mercado-20250217.png" medium="image" />
-    </item>
-    <item>
-      <title>Undurraga confirma afectaciones en sector arqueológico del Gigante de Tarapacá tras intromisión de deportistas franceses</title>
-      <link>https://www.latercera.com/nacional/noticia/undurraga-confirma-afectaciones-en-sector-arqueologico-del-gigante-de-tarapaca-tras-intromision-de-deportistas-franceses/</link>
-      <description>El ministro de Culturas informó que se presentarán los antecedentes recopilados al CDE, "para que se evalúen las acciones legales que correspondan”.</description>
-      <pubDate>Tue, 01 Dec 2026 20:03:41 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/Z7YWIQT325BVTIDIBSQPE3MHOQ.jpg?auth=8335a538f1e3db5fff582e1be5ae21e573a2cb9ad4e0ec13741c842e8490a104&amp;smart=true&amp;width=570&amp;height=380" medium="image" />
-    </item>
-    <item>
-      <title>Control de fronteras, aduanas e intercambio biométrico: gobierno de Kast avanza en nuevos acuerdos de seguridad con Trump</title>
-      <link>https://www.latercera.com/politica/noticia/control-de-fronteras-aduanas-e-intercambio-biometrico-gobierno-de-kast-avanza-en-nuevos-acuerdos-de-seguridad-con-trump/</link>
-      <description>Los instrumentos buscan fortalecer el intercambio de información y mejorar el control de cargas y medios de transporte, y así reforzar las capacidades de Chile y Estados Unidos para detectar amenazas y combatir el crimen organizado transnacional.</description>
-      <pubDate>Tue, 01 Dec 2026 19:55:50 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/JDJXM6VEMZFZJC6SPTRQKDTXPU.jpeg?auth=194041d77f9d9f866c3007a942ea84df6a83e4c5541960df8e56aa1bb2c62a99&amp;smart=true&amp;width=1280&amp;height=853" medium="image" />
-    </item>
-    <item>
-      <title>Trinidad Neira denuncia extorsión tras perder su celular: investigan amenazas por supuesto material privado</title>
-      <link>https://www.publimetro.cl/entretenimiento/2026/12/01/claves-del-caso-que-afecta-a-trini-neira-y-el-descargo-de-pamela-diaz/</link>
-      <description>La influencer habría recibido mensajes intimidatorios desde octubre, luego de extraviar su teléfono en un vehículo de transporte.</description>
-      <pubDate>Tue, 01 Dec 2026 19:51:03 +0000</pubDate>
-      <source>Publimetro Chile</source>
-      <ns0:content url="https://www.publimetro.cl/resizer/v2/4JTK27F37JCSTAD36SQA3QSNXY.jpg?auth=cb72fdeb6324c9d77ad67a9ea650453b6acfd3a84374b9b75d6c6c767cbadc91&amp;smart=true&amp;width=1920&amp;height=1080" medium="image" />
-    </item>
-    <item>
-      <title>Scooter en zona de exclusión: Las Condes activa plan para ordenar espacio público y mejorar la convivencia vial</title>
-      <link>https://www.latercera.com/nacional/noticia/scooter-en-zona-de-exclusion-las-condes-activa-plan-para-ordenar-es-espacio-publico-y-mejorar-la-convivencia-vial/</link>
-      <description>Desde este martes, las empresas Lime y Whoosh dejaron de prestar servicio en las calles de la comuna de la zona oriente. La idea del municipio es regular el funcionamiento de estos medios de transporte a través de una licitación.</description>
-      <pubDate>Tue, 01 Dec 2026 19:50:57 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/3IDAFPML4JDJRMFDO6XSB5NHTY.JPG?auth=9617ba0f45a65c188eaa328b23e6db1ffb269e4f197a16b9fbb242f29845bdeb&amp;smart=true&amp;width=4896&amp;height=3192" medium="image" />
-    </item>
-    <item>
-      <title>Meta fija en US$ 299 el precio de Muse Charm, su colgante con inteligencia artificial</title>
-      <link>https://www.latercera.com/pulso/noticia/meta-fija-en-us-299-el-precio-de-muse-charm-su-colgante-con-inteligencia-artificial/</link>
-      <description>El dispositivo, presentado por Mark Zuckerberg en septiembre, incluirá un año de 5G gratis de Verizon en Estados Unidos.</description>
-      <pubDate>Tue, 01 Dec 2026 19:40:34 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/7RR3AUJC5NCTFAPKJAWHFEOBGE.jpeg?auth=288308ef7201d390ce46e9e3797419acad9396b9d9dea9a66722a506773131e5&amp;smart=true&amp;width=800&amp;height=533" medium="image" />
-    </item>
-    <item>
-      <title>Comisión de Hacienda del Senado aprueba en general proyecto de reforma al mercado de capitales</title>
-      <link>https://www.latercera.com/pulso/noticia/comision-de-hacienda-del-senado-aprueba-en-general-proyecto-de-reforma-al-mercado-de-capitales/</link>
-      <description>En la instancia se aprobaron en particular los artículso e indicaciones del ejecutivo referidas a la creación del Fonavi y el AVV.</description>
-      <pubDate>Tue, 01 Dec 2026 19:38:38 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/NTRNUIOMDZG7ZBDFLIRBSK524E.jpg?auth=4001dcff914c36ab0923c84c0f6ad85937394c984b7493bac19cea4bc09061de&amp;smart=true&amp;width=4320&amp;height=2880" medium="image" />
-    </item>
-    <item>
-      <title>PAES Regular 2026: subsecretaria Valdés destaca jornadas sin incidentes y prevé que el proceso continúe con normalidad</title>
-      <link>https://www.latercera.com/nacional/noticia/paes-regular-2026-subsecretaria-valdes-destaca-primera-jornada-sin-incidentes-y-preve-que-el-proceso-continue-con-normalidad/</link>
-      <description>De acuerdo al calendario del Demre, los resultados de la prueba se darán a conocer el 4 de enero del 2027, fecha en donde también comenzará la etapa de postulación.</description>
-      <pubDate>Tue, 01 Dec 2026 19:35:31 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/GVYL4D5SFNDP5LA6FD6HYIIAYU.jpg?auth=c14607213e767429cf7aaf0462284f155831d86a83abe1bd18c4057e3094e4ad&amp;smart=true&amp;width=5154&amp;height=3436" medium="image" />
-    </item>
-    <item>
-      <title>UDLA debuta en el QS Sustainability Ranking 2027</title>
-      <link>https://www.latercera.com/educacion/noticia/udla-debuta-en-el-qs-sustainability-ranking-2027/</link>
-      <description>Universidad de Las Américas debutó en el QS Sustainability Ranking 2027, en el tramo 1.500+ a nivel mundial. Destacó entre las diez primeras universidades chilenas en cuatro de los nueve indicadores, con el octavo lugar en Sostenibilidad ambiental y Transferencia de conocimiento. Además superó la mediana latinoamericana en Impacto de la educación.</description>
-      <pubDate>Tue, 01 Dec 2026 19:35:25 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/33ANOSL5TBD35JBGGG6DZ35ETM.jfif?auth=e10735d4ca634f3556b55e84baad045df95ea9b66ccd6cb7387a218d255b4bb5&amp;smart=true&amp;width=678&amp;height=452" medium="image" />
-    </item>
-    <item>
-      <title>Repasa la victoria del Betis de Manuel Pellegrini sobre Extremadura por la segunda ronda de la Copa del Rey</title>
-      <link>https://www.latercera.com/el-deportivo/noticia/en-vivo-el-betis-de-manuel-pellegrini-visita-a-extremadura-por-la-segunda-ronda-de-la-copa-del-rey/</link>
-      <description>El cuadro del entrenador chileno se impuso a la oncena de la tercera división española y avanzó a la siguiente fase del mencionado torneo. Revive toda la emoción del partido en el siguiente relato virtual.</description>
-      <pubDate>Tue, 01 Dec 2026 19:34:45 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/GYEO6ZYVGBFNRHTSQJEPOYVXBI.jpg?auth=1b423671ad9400f3aa1f48c7441b7d3b7af017665c238f1b8a6a20bb2873e9ec&amp;smart=true&amp;width=2176&amp;height=1656" medium="image" />
-    </item>
-    <item>
-      <title>Desaparecido hace 20 días: fiscal confirma que cuerpo hallado en El Monte corresponde a jinete Aldo Ulloa</title>
-      <link>https://www.latercera.com/nacional/noticia/desaparecido-hace-20-dias-fiscal-confirma-que-cuerpo-hallado-en-el-monte-corresponde-a-jinete-aldo-ulloa/</link>
-      <description>El deportista huaso estaba siendo buscado desde el 11 de noviembre. Un piloto civil en una avioneta divisó el cuerpo y esa observación permitió su rescate desde el río.</description>
-      <pubDate>Tue, 01 Dec 2026 19:34:14 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/CTDXAAW2UFEXFEQVYQCBXALJOY.jpeg?auth=af84cd576ed6056a422ef4b56bb87ea1224c3d65a9cb21b85db196082db639fb&amp;smart=true&amp;width=1600&amp;height=1200" medium="image" />
-    </item>
-    <item>
-      <title>Empresas familiares buscan ampliar su aporte social y gobierno anuncia proyecto con incentivos tributarios para las donaciones</title>
-      <link>http://www.df.cl/empresas/industria/empresas-familiares-buscan-ampliar-su-aporte-social-y-gobierno-anuncia</link>
-      <description>La Asociación de Empresas Familiares presentó un mapa que reúne cerca de 50 iniciativas sociales impulsadas por sus socios. La ministra María Jesús Wulf adelantó a DF que el Ejecutivo ingresará al Congreso una propuesta para eliminar barreras e incorporar incentivos tributarios.</description>
-      <pubDate>Tue, 01 Dec 2026 19:30:44 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000000420261201160545/IMG_7039.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Habilitan trámite para postular o renovar las becas Junaeb: ¿Cómo solicitar beneficios?</title>
-      <link>https://www.latercera.com/servicios/noticia/habilitan-tramite-para-postular-o-renovar-las-becas-junaeb-como-solicitar-beneficios/</link>
-      <description>El organismo indicó que la gestión se encuentra dirigida a estudiantes de enseñanza básica, media o superior.</description>
-      <pubDate>Tue, 01 Dec 2026 19:22:45 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/W7I7A2SYOBEALML76TXRCUENX4.jpeg?auth=a0aa112218932283c6cbc18c811eb5550e79a51f8a6bee60092d90477fdd5edd&amp;smart=true&amp;width=1280&amp;height=854" medium="image" />
-    </item>
-    <item>
-      <title>Fernando Rabat enfrenta nuevas presiones para dejar Justicia tras rechazo de acusación constitucional</title>
-      <link>https://www.publimetro.cl/noticias/2026/12/01/fernando-rabat-enfrenta-nuevas-presiones-para-dejar-justicia-tras-rechazo-de-acusacion-constitucional/</link>
-      <description>Aunque la Cámara de Diputados rechazó el libelo impulsado por la oposición, las abstenciones de parlamentarios oficialistas reactivaron las críticas</description>
-      <pubDate>Tue, 01 Dec 2026 19:19:16 +0000</pubDate>
-      <source>Publimetro Chile</source>
-      <ns0:content url="https://www.publimetro.cl/resizer/v2/SSSZYPHCUBDHHHTBRVJ3V45TCI.jpg?auth=dec6787266b7335684563c0d142bb2208744311eb4d72dcc92047f1b29bf3035&amp;smart=true&amp;width=1920&amp;height=1080" medium="image" />
-    </item>
-    <item>
-      <title>Dólar cierra con fuerte caída bajo los $ 1.030 tras los avances del cobre y el nuevo anuncio de ventas de la Dipres</title>
-      <link>http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-c2r5k</link>
-      <description>El tipo de cambio viene de subir más de $ 40 en noviembre, anotando su racha de alzas mensuales más larga desde 2021. Hacienda informó que durante diciembre se realizarán liquidaciones de dólares por un total de hasta US$ 1.000 millones semanales.</description>
-      <pubDate>Tue, 01 Dec 2026 19:11:05 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261201/imag/foto_0000004720261201081446/grafico_dolar.png" medium="image" />
-    </item>
-    <item>
-      <title>El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat - La Tercera</title>
-      <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXhHXzc0d2RwN0Z2Z0dxb1dkamZwZDllUlA1MDFkeEF1T1pDWFdMYW9BVXZZR2o1Tm1TbGotWGszeG5PQTc2NC1TMGxvaTR1MHl3NWM0MW5SanRMbnNVQndXZ1dLMmFQOHhpVWFORndqMmcydW5fcnhKNVQ5WW9qMzBBdTFGZm8zTnRLc2NlS1M1UHV6X1FLN29wMnZSY2pESkRYRkRJa2dxMkl2Z3c5WnlHcU9Fa1J3eURTdnVfVHN4eUhicTVCMmhFTU13OU1iM0RpSjNhUjNPdko1bjVr0gGAAkFVX3lxTFBlQzZGZ0U0X25na2hJVV9SZXRQWnV4Q1M3b2UwUjlNTEtkdTVKOUxZb29GeENtQVVDMzFVUjYzd0V1RjNIVkcxcmxzY2wzWkRhejdjYWhaR20tQkY0YWdIVWtWcjY0cGJJQ3JRem5rdllwSDZaYjhyekZDNnZYa0I0TXphc0FqNWIyVExRb0xrRXZsT1d3b3V4NXIxd0dITUFtQ3ZkdER4dHJVNklwcU9IUEhRSHBVWlJZNXFSR29tTFdkSzFlR0xERjhQOV9JSzVFdnBrOFBDTkJXeXRFeVJLazNOcm50TU5FVmt6ei13M2tCc001LWlpY2pialBST1c?oc=5</link>
-      <description>El “cerco” de la Segpres a los diputados y el monitoreo de Kast: lo que no se vio de la acusación a Rabat La Tercera PwC Chile presenta: Fracasa acusación constitucional contra el ministro de Justicia / Auth dice que “es hora” de que Kast le pida el cargo a Rabat El Líbero El PDG después de salvar a Rabat: sospechas de negociación, bancada dividida y jefatura en entredicho BioBioChile Kast tras rechazo de AC contra Rabat: "No sigamos discutiendo un tema que no le cambiará la vida a las víctimas" Universidad de Chile Lo que implica para Kast (y para la oposición) el rechazo de la AC contra Rabat Ex-ante</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>Google News Chile</source>
-      <ns0:content url="https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300" medium="image" />
-    </item>
-    <item>
-      <title>Bloque anti Netanyahu logra acuerdo y se acerca a la formación de gobierno en Israel</title>
-      <link>https://www.latercera.com/mundo/noticia/bloque-anti-netanyahu-logra-acuerdo-y-se-acerca-a-la-formacion-de-gobierno-en-israel/</link>
-      <description>Yashar, la colectividad de Gadi Eisenkot, anunció el pacto con el partido de Naftali Bennett, en el que se detalla la repartición de carteras y funciones. Durante la misma jornada se conocieron críticos informes contra la acción de Israel en Gaza y Líbano, además de la denuncia de ataques de colonos contra iglesias en Cisjordania.</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/6PXNDLV4AFA4DNRT7Z6YQYKLWA.jpeg?auth=5ffd04fe7d87ee3e35f2f95e91f430555db98511ce3a5d98eb1ff841cb5177c2&amp;smart=true&amp;width=1204&amp;height=700" medium="image" />
-    </item>
-    <item>
-      <title>Abogado de Karen Rojo: “Ella tiene algunas ofertas de trabajo que las va a tener que evaluar a partir de ahora”</title>
-      <link>https://www.latercera.com/nacional/noticia/abogado-de-karen-rojo-ella-tiene-algunas-ofertas-de-trabajo-que-las-va-a-tener-que-evaluar-a-partir-de-ahora/</link>
-      <description>El defensor Fidel Castro aseguró que su representada se apegará totalmente a las disposiciones fijadas por el tribunal. "No queda exenta de responsabilidad, ahora ella cumple una condena en una modalidad diferente”, dice el abogado.</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/XG23I7K5L5FYTKF2KLOG2IJCIY.jpeg?auth=ad7a03ac6b409a6cf6890eb89decae4b5f46e20c509e807521facf1c671012f2&amp;smart=true&amp;width=4323&amp;height=2882" medium="image" />
-    </item>
-    <item>
-      <title>Corte de San Miguel cierra la puerta al recurso del padre cuya hija cayó del piso 11 con el que pretendía salir de la cárcel</title>
-      <link>https://www.latercera.com/nacional/noticia/corte-de-san-miguel-cierra-la-puerta-al-recurso-del-padre-cuya-hija-cayo-del-piso-11-con-el-que-pretendia-salir-de-la-carcel/</link>
-      <description>Es el segundo amparo que le rechazan a Jorge Constanzo, quien está en prisión preventiva. Su abogada Paula Vial dice que su detención es "arbitraria e ilegal" y llegará hasta la Suprema para revertir dicha cautelar.</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/NVR3GQHE6JD6XL5PBWQPYFLCTQ.jpg?auth=47e2cae9a40d55f63cb871903667a1dddc616c8bbefa29db21bba280cb959c1e&amp;smart=true&amp;width=6000&amp;height=4000" medium="image" />
-    </item>
-    <item>
-      <title>Axel Timmermann: “El Niño seguirá desafiando a nuestro planeta y probablemente cada vez más seguido”</title>
-      <link>https://www.latercera.com/nacional/noticia/axel-timmermann-el-nino-seguira-desafiando-a-nuestro-planeta-y-probablemente-cada-vez-mas-seguido/</link>
-      <description>Uno de los mayores exponentes mundiales en el fenómeno de El Niño advierte que el calentamiento global podría transformar los ciclos de este acontecimiento climático que ha tenido a Chile bajo inestabilidad climática durante este año. Advierte que se están haciendo más intensos, prolongados y regulares.</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/WVZUR2Z43JB6FFQHGWNIIE3VCY.jpg?auth=42d32a74e7b363e88c3f7f4ee5251dc121c5d3f59d632a575a36ffbc9a83cdfc&amp;smart=true&amp;width=974&amp;height=790" medium="image" />
-    </item>
-    <item>
-      <title>Claudio Orrego y Sergio Giacaman: la dupla que se perfila para liderar la asociación de gobernadores</title>
-      <link>https://www.latercera.com/nacional/noticia/claudio-orrego-y-sergio-giacaman-la-dupla-que-se-perfila-para-liderar-la-asociacion-de-gobernadores/</link>
-      <description>Los gobernadores de la Región Metropolitana y del Biobío apuestan por suceder a Alejandro Santana (Los Lagos) en la Agorechi. Aunque todavía no existe un acuerdo cerrado respecto de quién la presidirá, le corresponde a la oposición liderar el 2027 justo en un contexto en que la autoridad metropolitana ha buscado mayor protagonismo luego de ser absuelto de todos los cuestionamientos que buscaban destituirlo.</description>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/HCO6XKSAJVH25A7FDVEIAY4WMY.jpg?auth=b7d8f1a21cb1e815efb022e08d91e0331d5e14db3b6a1b0fefc34f3e057190a7&amp;smart=true&amp;width=2494&amp;height=2218" medium="image" />
-    </item>
-    <item>
-      <title>Kast lamenta muerte de carabinero y envía condolencias a su familia: “Su entrega no será olvidada”</title>
-      <link>https://www.latercera.com/nacional/noticia/kast-lamenta-muerte-de-carabinero-y-envia-condolencias-a-su-familia-su-entrega-no-sera-olvidada/</link>
-      <description>"Cayó cumpliendo el juramento que hizo de proteger a los demás, incluso a costa de su propia vida”, sostuvo el Mandatario.</description>
-      <pubDate>Tue, 01 Dec 2026 18:57:51 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/RNWQAG7DCNHODJVDAJGF75RE44.jpg?auth=3a7ad6fca63300de62ad0c7304ccfa105874a91f0605d15705c6dc3d8e808fa0&amp;smart=true&amp;width=3408&amp;height=2272" medium="image" />
-    </item>
-    <item>
-      <title>Fernando Rabat supera la AC, pero no el fuego amigo: parlamentarios oficialistas insisten en que debe dejar el gabinete</title>
-      <link>https://www.latercera.com/politica/noticia/fernando-rabat-supera-la-ac-pero-no-el-fuego-amigo-parlamentarios-oficialistas-insisten-en-que-debe-dejar-el-gabinete/</link>
-      <description>Pese a que el Presidente Kast ha reafirmado que el titular de Justicia y Derechos Humanos no dejará el cargo, parlamentarios de Chile Vamos hacen un llamado al Mandatario a reconsiderar la permanencia del abogado en el gobierno.</description>
-      <pubDate>Tue, 01 Dec 2026 18:56:17 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/4YRLWK3VW5HKHPR53AXFJKRLQU.jpg?auth=399007072db165992d55dfbbf4660cf182b500af74fd3e1bcc5916a94260b77a&amp;smart=true&amp;width=1280&amp;height=854" medium="image" />
-    </item>
-    <item>
-      <title>Ministra Arzola presenta circular con herramientas para implementar ley Escuelas Protegidas en colegios</title>
-      <link>https://www.latercera.com/nacional/noticia/ministra-arzola-presenta-circular-con-herramientas-para-implementar-ley-escuelas-protegidas-en-colegios/</link>
-      <description>Desde el Mineduc precisaron que el documento busca entregar claridad sobre cómo actuar frente a situaciones que puedan afectar la seguridad de las comunidades educativas.</description>
-      <pubDate>Tue, 01 Dec 2026 18:55:11 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/AML3ARUIKFANNFSSDIEQ27QIBI.jpeg?auth=5d86dec588e887692b78dbc8088edb44d89785746ab786689a3935a88c67eb3a&amp;smart=true&amp;width=1600&amp;height=1066" medium="image" />
-    </item>
-    <item>
-      <title>¿Anunciaron lluvia y en tu comuna no cayó ni una gota? Esto es lo que pasó</title>
-      <link>https://www.latercera.com/videos/noticia/anunciaron-lluvia-y-en-tu-comuna-no-cayo-ni-una-gota-esto-es-lo-que-paso/</link>
-      <description>Los chubascos pueden descargar lluvia con fuerza en una comuna, mientras que al lado puede no caer nada. En esta segunda parte te explicamos por qué pasa eso y qué significa que pronostiquen una alta presión.</description>
-      <pubDate>Tue, 01 Dec 2026 18:53:57 +0000</pubDate>
-      <source>La Tercera</source>
-      <ns0:content url="https://www.latercera.com/resizer/v2/7LRICXV44BHTRIKERBSBAVBLPE.jpg?auth=84d464d26ea106e4bfde00db122a597e9911e1e867719f202c3c702435027814&amp;smart=true&amp;width=888&amp;height=500" medium="image" />
-    </item>
-    <item>
-      <title>Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos</title>
-      <link>http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia</link>
-      <description>Alemana Voice es un sistema de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente. A la fecha, registra más de 27 mil consultas médicas.</description>
-      <pubDate>Tue, 01 Dec 2026 18:53:19 +0000</pubDate>
-      <source>Diario Financiero</source>
-      <ns0:content url="https://www.df.cl/noticias/site/artic/20261130/imag/foto_0000000520261130143915/upscalemediatransformed7.jpeg" medium="image" />
     </item>
   </channel>
 </rss>
